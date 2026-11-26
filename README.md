@@ -1,30 +1,24 @@
-# [Tytuł projektu]
+# Wykrywanie przejść dla pieszych z ortofotomapy z użyciem głębokiego uczenia maszynowego
 
 Projekt zespołowy z przedmiotu **Sztuczna inteligencja w przetwarzaniu geodanych** (geoinformatyka, I stopień).
 
-- **Zespół:** [imię i nazwisko (@login GitHub)], [imię i nazwisko (@login)], [imię i nazwisko (@login)]
-- **Temat:** [numer i nazwa tematu z listy albo temat własny]
-- **Obszar:** Kraków [inny obszar uzasadnijcie w karcie projektu]
+- **Zespół:** Dawid Kalbarczyk @DawidKalbarczyk, Bassam Mandhili @KinfThaDerp
+- **Temat:** 6 - Przejścia dla pieszych z ortofotomapy
+- **Obszar:** Kraków
 
 ## Pytanie
 
-[Jedno zdanie: jaką decyzję wspiera wynik i kto z niego skorzysta.]
-
-## Jak uruchomić
-
-1. Otwórzcie notatnik w Google Colab: *Plik → Otwórz notatnik → GitHub* i wklejcie adres tego repozytorium.
-2. Uruchamiajcie notatniki z folderu `notebooks` w kolejności numerów.
-3. Dane pobiera kod z notatników; nie ma ich w repozytorium (zob. `data/README.md`).
+Czy na podstawie ortofotomapy możliwe jest skuteczne wykrywanie i lokalizowanie przejść dla pieszych oraz wykorzystanie pozyskanych danych do analizy infrastruktury drogowej (ilości przejsć na badanym obszarze) i poprawy bezpieczeństwa pieszych?
 
 ## Struktura repozytorium
 
-| Folder | Zawartość |
-| --- | --- |
-| `docs/` | karta projektu, przegląd literatury, plan pracy, karta danych, raport |
-| `notebooks/` | notatniki Colab, numerowane w kolejności uruchamiania |
-| `src/` | funkcje używane w kilku notatnikach |
-| `data/` | dane pobierane kodem; nie trafiają do repozytorium |
-| `wyniki/` | mapy, wykresy i małe warstwy wynikowe, do ok. 10 MB |
+| Folder         | Zawartość                                                            |
+| -------------- | ---------------------------------------------------------------------- |
+| `docs/`      | karta projektu, przegląd literatury, plan pracy, karta danych, raport |
+| `notebooks/` | notatniki Colab, numerowane w kolejności uruchamiania                 |
+| `src/`       | funkcje używane w kilku notatnikach                                   |
+| `data/`      | dane pobierane kodem; nie trafiają do repozytorium                    |
+| `wyniki/`    | mapy, wykresy i małe warstwy wynikowe, do ok. 10 MB                   |
 
 ## Kamienie milowe
 
